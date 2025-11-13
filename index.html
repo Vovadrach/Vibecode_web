@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гайд по Вайб-Кодингу | AI Development</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Neural Network Background -->
+    <canvas id="neuralCanvas"></canvas>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">🚀 Вайб-Кодинг</h1>
+            <p class="tagline">Создавай приложения с помощью AI</p>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2 class="hero-title">Начни Создавать с AI</h2>
+            <p class="hero-subtitle">Пошаговый гайд по настройке среды для вайб-кодинга</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title">Необходимые Сервисы</h2>
+            <div class="cards-grid">
+                <!-- Warp Card -->
+                <div class="card" data-service="warp">
+                    <div class="card-icon">⚡</div>
+                    <h3 class="card-title">Warp</h3>
+                    <p class="card-subtitle">AI Terminal</p>
+                    <p class="card-description">Удобное текстовое управление компьютером и запуск команд через современный терминал с AI-подсказками</p>
+                    <a href="https://www.warp.dev/" target="_blank" class="card-link">Установить →</a>
+                </div>
+
+                <!-- GitHub Card -->
+                <div class="card" data-service="github">
+                    <div class="card-icon">📦</div>
+                    <h3 class="card-title">GitHub</h3>
+                    <p class="card-subtitle">Хранилище кода</p>
+                    <p class="card-description">Размещение папки проекта для доступа к Vercel и работы с вайб-кодингом</p>
+                    <a href="https://github.com/" target="_blank" class="card-link">Регистрация →</a>
+                </div>
+
+                <!-- Supabase Card -->
+                <div class="card" data-service="supabase">
+                    <div class="card-icon">🗄️</div>
+                    <h3 class="card-title">Supabase</h3>
+                    <p class="card-subtitle">Backend & Database</p>
+                    <p class="card-description">Полноценный бэкенд: база данных PostgreSQL, аутентификация, API и хранилище файлов для разработки приложений</p>
+                    <a href="https://supabase.com/" target="_blank" class="card-link">Начать →</a>
+                </div>
+
+                <!-- Vercel Card -->
+                <div class="card" data-service="vercel">
+                    <div class="card-icon">🌐</div>
+                    <h3 class="card-title">Vercel</h3>
+                    <p class="card-subtitle">Deployment</p>
+                    <p class="card-description">Бесплатный деплой неограниченного количества приложений для личных проектов</p>
+                    <a href="https://vercel.com/" target="_blank" class="card-link">Зарегистрироваться →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap Section -->
+    <section class="roadmap">
+        <div class="container">
+            <h2 class="section-title">Дорожная Карта</h2>
+            <div class="roadmap-track">
+                <div class="roadmap-step active" data-step="1">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Установка Warp</h3>
+                        <p>Современный AI-терминал</p>
+                    </div>
+                </div>
+
+                <div class="roadmap-step" data-step="2">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>CLI Tools</h3>
+                        <p>GitHub, Supabase, Vercel</p>
+                    </div>
+                </div>
+
+                <div class="roadmap-step" data-step="3">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>AI Code Tool</h3>
+                        <p>Claude Code или Qoder</p>
+                    </div>
+                </div>
+
+                <div class="roadmap-step" data-step="4">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Разработка</h3>
+                        <p>Создание и тестирование</p>
+                    </div>
+                </div>
+
+                <div class="roadmap-step" data-step="5">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>Деплой</h3>
+                        <p>GitHub → Vercel</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Instructions -->
+    <section class="instructions">
+        <div class="container">
+            <h2 class="section-title">Пошаговая Инструкция</h2>
+
+            <!-- Step 1 -->
+            <div class="instruction-block">
+                <div class="instruction-header">
+                    <span class="instruction-number">01</span>
+                    <h3>Установи Warp Terminal</h3>
+                </div>
+                <div class="instruction-body">
+                    <p>Скачай и установи Warp с официального сайта</p>
+                    <div class="code-block">
+                        <code># Или используй Homebrew (macOS)
+brew install --cask warp</code>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="instruction-block">
+                <div class="instruction-header">
+                    <span class="instruction-number">02</span>
+                    <h3>Установи CLI инструменты</h3>
+                </div>
+                <div class="instruction-body">
+                    <p>В Warp терминале установи необходимые CLI для управления сервисами через промпты:</p>
+                    <div class="code-block">
+                        <code># GitHub CLI
+brew install gh
+gh auth login
+
+# Supabase CLI
+brew install supabase/tap/supabase
+
+# Vercel CLI
+npm i -g vercel</code>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="instruction-block">
+                <div class="instruction-header">
+                    <span class="instruction-number">03</span>
+                    <h3>Выбери AI Code Tool</h3>
+                </div>
+                <div class="instruction-body">
+                    <p><strong>Вариант 1: Claude Code CLI (рекомендуется)</strong></p>
+                    <div class="code-block">
+                        <code># Установка Claude Code
+curl -fsSL https://claude.ai/install.sh | bash
+
+# Или через npm
+npm install -g @anthropic-ai/claude-code</code>
+                    </div>
+
+                    <p><strong>Вариант 2: Qoder CLI</strong></p>
+                    <div class="code-block">
+                        <code># Скачай с https://qoder.com/download
+# Qoder: $10/месяц, лимиты трудно исчерпать для базовых проектов</code>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="instruction-block">
+                <div class="instruction-header">
+                    <span class="instruction-number">04</span>
+                    <h3>Начни Разработку</h3>
+                </div>
+                <div class="instruction-body">
+                    <p>Напиши промпт с видением своего продукта:</p>
+                    <div class="code-block">
+                        <code># Claude Code
+claude-code "Создай веб-приложение для управления задачами с авторизацией"
+
+# Qoder
+qoder "Создай веб-приложение для управления задачами с авторизацией"</code>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 5 -->
+            <div class="instruction-block">
+                <div class="instruction-header">
+                    <span class="instruction-number">05</span>
+                    <h3>Запусти Локальный Сервер</h3>
+                </div>
+                <div class="instruction-body">
+                    <p>После завершения генерации кода, попроси AI запустить локальный сервер:</p>
+                    <div class="code-block">
+                        <code>"Запусти локальный dev сервер"
+
+# Появится ссылка типа http://localhost:3000</code>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 6 -->
+            <div class="instruction-block">
+                <div class="instruction-header">
+                    <span class="instruction-number">06</span>
+                    <h3>Настрой Supabase Backend</h3>
+                </div>
+                <div class="instruction-body">
+                    <p>Если используешь бэкенд, создай проект в Supabase и предоставь ключи:</p>
+                    <div class="code-block">
+                        <code># В панели Supabase → Settings → API
+# Нужны два ключа:
+
+SUPABASE_URL=https://твой-проект.supabase.co
+SUPABASE_ANON_KEY=твой-публичный-ключ</code>
+                    </div>
+                    <p>Передай эти ключи в промпте AI для интеграции с бэкендом</p>
+                </div>
+            </div>
+
+            <!-- Step 7 -->
+            <div class="instruction-block">
+                <div class="instruction-header">
+                    <span class="instruction-number">07</span>
+                    <h3>Тестирование</h3>
+                </div>
+                <div class="instruction-body">
+                    <p>Открой локальную ссылку в браузере и тестируй приложение. Вноси правки через промпты</p>
+                </div>
+            </div>
+
+            <!-- Step 8 -->
+            <div class="instruction-block">
+                <div class="instruction-header">
+                    <span class="instruction-number">08</span>
+                    <h3>Деплой на GitHub</h3>
+                </div>
+                <div class="instruction-body">
+                    <p>Когда готов задеплоить проект, попроси AI сделать commit:</p>
+                    <div class="code-block">
+                        <code># AI выполнит автоматически
+git add .
+git commit -m "Initial commit"
+git push origin main</code>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 9 -->
+            <div class="instruction-block">
+                <div class="instruction-header">
+                    <span class="instruction-number">09</span>
+                    <h3>Деплой на Vercel</h3>
+                </div>
+                <div class="instruction-body">
+                    <p>После пуша на GitHub, задеплой через Vercel CLI:</p>
+                    <div class="code-block">
+                        <code># В терминале
+vercel --prod
+
+# Получишь публичную ссылку на приложение
+# Например: https://твой-проект.vercel.app</code>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips Section -->
+    <section class="tips">
+        <div class="container">
+            <h2 class="section-title">💡 Полезные Советы</h2>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-icon">💰</div>
+                    <h4>Qoder Pricing</h4>
+                    <p>$10/месяц — практически невозможно исчерпать лимиты для базовых проектов</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🔄</div>
+                    <h4>Итеративная Разработка</h4>
+                    <p>Тестируй локально и вноси изменения через промпты перед деплоем</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🔑</div>
+                    <h4>Безопасность Ключей</h4>
+                    <p>Используй .env файлы для хранения Supabase ключей, не коммить их в Git</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🚀</div>
+                    <h4>Vercel Auto-Deploy</h4>
+                    <p>Настрой автодеплой: каждый push в main → автоматическое обновление на Vercel</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Создано для упрощения старта в AI-разработке</p>
+            <p class="footer-note">Начни создавать будущее уже сегодня 🚀</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
