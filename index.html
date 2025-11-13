@@ -166,23 +166,35 @@ npm i -g vercel</code>
             <div class="instruction-block">
                 <div class="instruction-header">
                     <span class="instruction-number">03</span>
-                    <h3>Выбери AI Code Tool</h3>
+                    <h3>Выбери и Установи AI Code Tool</h3>
                 </div>
                 <div class="instruction-body">
                     <p><strong>Вариант 1: Claude Code CLI (рекомендуется)</strong></p>
                     <div class="code-block">
-                        <code># Установка Claude Code
+                        <code># Установка через curl
 curl -fsSL https://claude.ai/install.sh | bash
 
 # Или через npm
-npm install -g @anthropic-ai/claude-code</code>
-                    </div>
+npm install -g @anthropic-ai/claude-code
 
-                    <p><strong>Вариант 2: Qoder CLI</strong></p>
-                    <div class="code-block">
-                        <code># Скачай с https://qoder.com/download
-# Qoder: $10/месяц, лимиты трудно исчерпать для базовых проектов</code>
+# Проверь установку
+claude doctor</code>
                     </div>
+                    <p style="font-size: 12px; color: #a0a0b0; margin-top: 8px;">⚠️ Требуется подписка Claude Pro или Max</p>
+                    <p style="font-size: 12px; color: #06ffa5; margin-top: 8px;"><strong>Запуск:</strong> Введи <code style="background: #0d0d15; padding: 2px 6px; border-radius: 4px; color: #06ffa5;">claude</code> в терминале</p>
+
+                    <p style="margin-top: 20px;"><strong>Вариант 2: Qoder CLI</strong></p>
+                    <div class="code-block">
+                        <code># Установка: скачай установщик
+# https://qoder.com/download
+# После установки через инсталлятор, доступен в терминале
+
+# Проверь версию
+qodercli --version</code>
+                    </div>
+                    <p style="font-size: 12px; color: #a0a0b0; margin-top: 8px;">💰 $10/месяц — лимиты трудно исчерпать для базовых проектов</p>
+                    <p style="font-size: 12px; color: #06ffa5; margin-top: 8px;"><strong>Запуск:</strong> Введи <code style="background: #0d0d15; padding: 2px 6px; border-radius: 4px; color: #06ffa5;">qodercli</code> в терминале</p>
+
                     <p class="ai-note">💡 Можешь сказать Warp: "установи Claude Code CLI" — терминал сам подберёт команду</p>
                 </div>
             </div>
@@ -191,17 +203,22 @@ npm install -g @anthropic-ai/claude-code</code>
             <div class="instruction-block">
                 <div class="instruction-header">
                     <span class="instruction-number">04</span>
-                    <h3>Начни Разработку</h3>
+                    <h3>Запусти AI Tool и Начни Разработку</h3>
                 </div>
                 <div class="instruction-body">
-                    <p>Напиши промпт с видением своего продукта:</p>
+                    <p>Открой терминал в папке проекта и запусти выбранный AI инструмент:</p>
                     <div class="code-block">
-                        <code># Claude Code
-claude-code "Создай веб-приложение для управления задачами с авторизацией"
+                        <code># Для Claude Code CLI
+claude
 
-# Qoder
-qoder "Создай веб-приложение для управления задачами с авторизацией"</code>
+# Для Qoder CLI
+qodercli</code>
                     </div>
+                    <p style="margin-top: 12px;">После запуска напиши промпт с видением своего продукта:</p>
+                    <div class="code-block">
+                        <code>Создай веб-приложение для управления задачами с авторизацией, используй React и современный дизайн</code>
+                    </div>
+                    <p class="ai-note">💡 Каждый раз при открытии терминала вводи <code style="background: #0d0d15; padding: 2px 6px; border-radius: 4px; color: #06ffa5;">claude</code> или <code style="background: #0d0d15; padding: 2px 6px; border-radius: 4px; color: #06ffa5;">qodercli</code> чтобы начать работу</p>
                 </div>
             </div>
 
@@ -318,6 +335,11 @@ vercel --prod
                     <div class="tip-icon">🚀</div>
                     <h4>Vercel Auto-Deploy</h4>
                     <p>Настрой автодеплой: каждый push в main → автоматическое обновление на Vercel</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">⚡</div>
+                    <h4>Запуск AI Tools</h4>
+                    <p>Команды: <code style="background: #0d0d15; padding: 2px 6px; border-radius: 4px; color: #06ffa5;">claude</code> (Claude Code) или <code style="background: #0d0d15; padding: 2px 6px; border-radius: 4px; color: #06ffa5;">qodercli</code> (Qoder). Вводи каждый раз при открытии терминала!</p>
                 </div>
             </div>
         </div>
