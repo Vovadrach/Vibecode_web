@@ -348,6 +348,23 @@ body {
     display: block;
 }
 
+/* AI Note */
+.ai-note {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-top: 12px;
+    padding: 10px 15px;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(0, 212, 255, 0.05));
+    border-left: 3px solid var(--accent-cyan);
+    border-radius: 6px;
+    line-height: 1.5;
+}
+
+.ai-note strong {
+    color: var(--accent-cyan);
+    font-weight: 600;
+}
+
 /* Tips Section */
 .tips {
     padding: 30px 0 40px;
