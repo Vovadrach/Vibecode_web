@@ -131,11 +131,6 @@
                 </div>
                 <div class="instruction-body">
                     <p>Скачай и установи Warp с официального сайта</p>
-                    <div class="code-block">
-                        <code># Или используй Homebrew (macOS)
-brew install --cask warp</code>
-                    </div>
-                    <p class="ai-note">💡 <strong>Warp понимает естественный язык!</strong> Можешь просто написать "установи warp" вместо точной команды</p>
                 </div>
             </div>
 
@@ -146,19 +141,8 @@ brew install --cask warp</code>
                     <h3>Установи CLI инструменты</h3>
                 </div>
                 <div class="instruction-body">
-                    <p>В Warp терминале установи необходимые CLI для управления сервисами через промпты:</p>
-                    <div class="code-block">
-                        <code># GitHub CLI
-brew install gh
-gh auth login
-
-# Supabase CLI
-brew install supabase/tap/supabase
-
-# Vercel CLI
-npm i -g vercel</code>
-                    </div>
-                    <p class="ai-note">💡 <strong>Не обязательно копировать команды!</strong> Напиши в Warp: "установи GitHub CLI, Supabase CLI и Vercel CLI" — он всё поймёт</p>
+                    <p>В Warp терминале установи необходимые CLI для управления сервисами</p>
+                    <p class="ai-note">💡 <strong>Warp понимает естественный язык!</strong> Просто напиши что нужно установить, например: "установи GitHub CLI, Supabase CLI и Vercel CLI"</p>
                 </div>
             </div>
 
@@ -170,32 +154,14 @@ npm i -g vercel</code>
                 </div>
                 <div class="instruction-body">
                     <p><strong>Вариант 1: Claude Code CLI (рекомендуется)</strong></p>
-                    <div class="code-block">
-                        <code># Установка через curl
-curl -fsSL https://claude.ai/install.sh | bash
-
-# Или через npm
-npm install -g @anthropic-ai/claude-code
-
-# Проверь установку
-claude doctor</code>
-                    </div>
+                    <p style="font-size: 13px; color: #a0a0b0; margin: 8px 0;">Попроси Warp: "установи Claude Code CLI"</p>
                     <p style="font-size: 12px; color: #a0a0b0; margin-top: 8px;">⚠️ Требуется подписка Claude Pro или Max</p>
                     <p style="font-size: 12px; color: #06ffa5; margin-top: 8px;"><strong>Запуск:</strong> Введи <code style="background: #0d0d15; padding: 2px 6px; border-radius: 4px; color: #06ffa5;">claude</code> в терминале</p>
 
                     <p style="margin-top: 20px;"><strong>Вариант 2: Qoder CLI</strong></p>
-                    <div class="code-block">
-                        <code># Установка: скачай установщик
-# https://qoder.com/download
-# После установки через инсталлятор, доступен в терминале
-
-# Проверь версию
-qodercli --version</code>
-                    </div>
+                    <p style="font-size: 13px; color: #a0a0b0; margin: 8px 0;">Скачай установщик с <a href="https://qoder.com/download" target="_blank" style="color: #06ffa5; text-decoration: none;">qoder.com/download</a></p>
                     <p style="font-size: 12px; color: #a0a0b0; margin-top: 8px;">💰 $10/месяц — лимиты трудно исчерпать для базовых проектов</p>
                     <p style="font-size: 12px; color: #06ffa5; margin-top: 8px;"><strong>Запуск:</strong> Введи <code style="background: #0d0d15; padding: 2px 6px; border-radius: 4px; color: #06ffa5;">qodercli</code> в терминале</p>
-
-                    <p class="ai-note">💡 Можешь сказать Warp: "установи Claude Code CLI" — терминал сам подберёт команду</p>
                 </div>
             </div>
 
@@ -229,12 +195,7 @@ qodercli</code>
                     <h3>Запусти Локальный Сервер</h3>
                 </div>
                 <div class="instruction-body">
-                    <p>После завершения генерации кода, попроси AI запустить локальный сервер:</p>
-                    <div class="code-block">
-                        <code>"Запусти локальный dev сервер"
-
-# Появится ссылка типа http://localhost:3000</code>
-                    </div>
+                    <p>После завершения генерации кода, попроси AI запустить локальный dev сервер. Появится ссылка типа http://localhost:3000</p>
                 </div>
             </div>
 
@@ -275,13 +236,7 @@ SUPABASE_ANON_KEY=твой-публичный-ключ</code>
                     <h3>Деплой на GitHub</h3>
                 </div>
                 <div class="instruction-body">
-                    <p>Когда готов задеплоить проект, попроси AI сделать commit:</p>
-                    <div class="code-block">
-                        <code># AI выполнит автоматически
-git add .
-git commit -m "Initial commit"
-git push origin main</code>
-                    </div>
+                    <p>Когда готов задеплоить проект, попроси Warp сделать commit и push на GitHub</p>
                 </div>
             </div>
 
@@ -292,15 +247,7 @@ git push origin main</code>
                     <h3>Деплой на Vercel</h3>
                 </div>
                 <div class="instruction-body">
-                    <p>После пуша на GitHub, задеплой через Vercel CLI:</p>
-                    <div class="code-block">
-                        <code># В терминале
-vercel --prod
-
-# Получишь публичную ссылку на приложение
-# Например: https://твой-проект.vercel.app</code>
-                    </div>
-                    <p class="ai-note">💡 Или просто скажи Warp: "задеплой этот проект на Vercel в продакшн"</p>
+                    <p>После пуша на GitHub, попроси Warp задеплоить проект на Vercel. Получишь публичную ссылку на приложение</p>
                 </div>
             </div>
         </div>
